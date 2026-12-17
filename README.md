@@ -11,7 +11,3 @@ python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python main.py
 ```
-
-Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
-
-環境によっては、アプリにマウス操作やキーボード入力の監視を許可する必要があります。
