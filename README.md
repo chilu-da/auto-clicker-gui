@@ -1,18 +1,10 @@
 # オートクリックツール
 
-クリック間隔を設定し、指定したキーで開始・停止する小さなTkinterアプリです。
+指定した間隔で、カーソルの位置を繰り返しクリックするアプリです。間隔を画面で設定し、F10で開始、F12で停止、Escで終了します。
 
-## 制作状況
+## 起動
 
-2024年の試作。GUIとクリック処理が残っています。
-
-## 動作環境
-
-Python 3.11 と Tkinter。Linuxで必要な場合はディストリビューションの Tkinter パッケージも導入してください。 pyautogui と pynput。グローバル入力を受け取れるデスクトップ環境で使います。
-
-## 実行方法
-
-リポジトリ直下で実行します。Windowsではコマンド内の `.venv/bin/python` を `.venv\Scripts\python.exe` に読み替えてください。
+Python 3.11とTkinterが必要です。
 
 ```sh
 python -m venv .venv
@@ -20,6 +12,6 @@ python -m venv .venv
 .venv/bin/python main.py
 ```
 
-## 制約と残作業
+Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
 
-OSごとの入力許可と、グローバルホットキーの実機検証が残っています。操作を自動化してよい自分の環境で実行してください。
+環境によっては、アプリにマウス操作やキーボード入力の監視を許可する必要があります。
